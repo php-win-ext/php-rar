@@ -77,7 +77,7 @@ jobs:
       matrix:
         include:
           - arch: x86_64
-            runner: ubuntu-latest
+            runner: ubuntu-24.04
           - arch: aarch64
             runner: ubuntu-24.04-arm
     steps:
@@ -156,7 +156,7 @@ jobs:
           path: '*.xml'
 
   php86-linux:
-    name: PHP 8.6 RC (${{ matrix.ts }}, debug)
+    name: PHP 8.6 (${{ matrix.ts }}, debug)
     runs-on: ubuntu-latest
     continue-on-error: true
     strategy:
@@ -203,7 +203,7 @@ jobs:
           path: report.xml
 
   php86-windows:
-    name: Windows PHP 8.6 RC (${{ matrix.ts }})
+    name: Windows PHP 8.6 (${{ matrix.ts }})
     runs-on: windows-2025-vs2026
     continue-on-error: true
     strategy:
